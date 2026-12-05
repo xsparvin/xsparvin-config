@@ -96,6 +96,7 @@ jobs:
           echo "XRAY_BIN=$RUNNER_TEMP/xray/xray" >> "$GITHUB_ENV"
 
       - name: Fetch, transform and health-check
+        env: {HEALTHCHECK_ROUNDS: "4"}
         run: python scripts/build.py
 
       - name: Commit and push

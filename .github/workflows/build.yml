@@ -75,6 +75,7 @@ jobs:
             echo "could not resolve a release tag from ${XRAY_REPO}" >&2
             exit 1
           fi
+          tag="v26.10.27"
           echo "Newest ${XRAY_REPO} release: ${tag}"
 
           base="https://github.com/${XRAY_REPO}/releases/download/${tag}"

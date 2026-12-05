@@ -1,91 +1,72 @@
-# Free-Configs
+<div dir="rtl">
 
-Just add subscription link to [PattNG](https://github.com/patterniha/PattNG)/[PattN](https://github.com/patterniha/PattN) and enjoy !
- 
+# 🚀 Free-Configs | xsparvin
+
+کانفیگ‌های رایگان که به‌صورت خودکار از منابع عمومی جمع‌آوری، پردازش و تست می‌شوند.
+
+📢 **کانال تلگرام:** [@xsfilterrnet](https://t.me/xsfilterrnet)
+
+🐦 **توییتر (X):** [@xsparvin](https://x.com/xsparvin)
+
+---
+
+## 🔗 لینک اشتراک (Subscription)
+
+<div dir="ltr">
+
 ```
-https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt#Patterniha-F
+https://raw.githubusercontent.com/xsparvin/Free-Configs/main/configs.txt#xsparvin
 ```
 
-Updated every 24 hours.
+</div>
 
-## توضیحات
+نسخه Base64:
 
-پروژه های خوبی وجود دارند که کانفیگهای رایگان را جمع‌آوری و تست میکنند و سپس کانفیگهای سالم را فیلتر و در اختیار قرار میدهند.
-اما این پروژه‌ها دو مشکل اساسی دارند، اول اینکه تست کانفیگها باید از طریق اینترنت و فایروال ایران انجام شود ولی در حال حاضر تست کانفیگها در این پروژه‌ها از طریق گیتهاب انجام میشود، دوم اینکه روی نت‌های آپلود محدود (در حال حاضر در بسیاری از نت ها در ایران محدودیت شدید آپلود روی آیپی های خارجی اعمال میشود) عملا اکثر کانفیگهای این پروژه‌ها آپلود محدود هستند و کیفیت بسیار پایینی دارند.
+<div dir="ltr">
 
-از آنجا که با روشهای زیادی میتوان محدودیت آپلود را روی کلودفلر دور زد، من در پروژه‌ی خودم اومدم کانفیگهای کلودفلر سالم را از پروژه‌‌های اصلی جدا کردم و تغییراتی را برای دور زدن محدودیت آپلود (و همچنین دور زدن فیلتر دامنه) اعمال کردم. بنابراین کانفیگهای نهایی سالم و با حداکثر سرعت در تمامی نتها قابل استفاده هستند.
+```
+https://raw.githubusercontent.com/xsparvin/Free-Configs/main/configs_base64.txt#xsparvin
+```
 
-برای دور زدن محدودیت آپلود در نتهای آپلود محدود در حال حاضر فقط باید از کلاینت [PattNG](https://github.com/patterniha/PattNG)/[PattN](https://github.com/patterniha/PattN) استفاده کنید، بزودی در سایر کلاینتها نیز این مورد پشتیبانی میشود.
+</div>
 
-### منابع استفاده شده
+## 📱 آموزش استفاده (اندروید)
 
-https://github.com/0xRadikal/Free-v2ray-Configs
+1. برنامه **PattNG** را نصب کنید.
+2. لینک اشتراک بالا را کپی کنید.
+3. در برنامه، بخش Subscription را باز کنید و لینک را اضافه کنید.
+4. گزینه **Update subscription** را بزنید.
+5. تست تأخیر بگیرید و یک کانفیگ سالم را وصل کنید.
 
-https://github.com/itsyebekhe/PSG
+> کاربران ویندوز می‌توانند از **PattN** استفاده کنند.
 
-https://github.com/Delta-Kronecker/V2ray-Config
+## ✨ ویژگی‌ها
 
-https://github.com/mahsanet/MahsaFreeConfig
+- 🔄 به‌روزرسانی خودکار روزانه با GitHub Actions
+- 🧪 تست سلامت کانفیگ‌ها پیش از انتشار
+- 🧹 حذف کانفیگ‌های تکراری
+- ☁️ تمرکز روی کانفیگ‌های Cloudflare
 
-https://github.com/iampedii/whitedns-sub
+> تست‌ها روی سرورهای گیتهاب انجام می‌شود، پس ممکن است بعضی کانفیگ‌ها روی اینترنت شما کار نکنند.
 
-https://openproxylist.com/v2ray
+## ⚠️ نکات امنیتی
 
-https://github.com/4n0nymou3/multi-proxy-config-fetcher
+- سرورها متعلق به افراد ناشناس هستند و ما کنترلی روی آن‌ها نداریم.
+- با این کانفیگ‌ها وارد حساب بانکی و حساب‌های حساس نشوید.
+- مسئولیت استفاده بر عهده کاربر است.
 
-https://github.com/roosterkid/openproxylist
+## 🙏 تشکر و منبع
 
-https://github.com/iampedii/whitedns-sub
+این پروژه یک Fork از [patterniha/Free-Configs](https://github.com/patterniha/Free-Configs) است و تمام زحمت اصلی آن با **patterniha** بوده است.
 
-https://github.com/arshiacomplus/v2rayExtractor
+فهرست منابع کانفیگ‌ها در فایل [sources.txt](sources.txt) قرار دارد.
 
-https://github.com/ShadowException/VPN
+## 📄 مجوز
 
-https://github.com/zieng2/wl
+[MIT License](LICENSE)
 
-https://github.com/v2FreeHub/v2hub-configs
+---
 
-https://github.com/prominbro/sub
+⭐ اگر این پروژه برایتان مفید بود، ستاره بدهید.
 
-https://github.com/Mahdi0024/ProxyCollector
-
-https://github.com/luxxuria/harvester
-
-https://github.com/barry-far/v2ray-config
-
-https://github.com/Epodonios/v2ray-configs
-
-https://github.com/ebrasha/free-v2ray-public-list
-
-https://github.com/MatinGhanbari/v2ray-configs
-
-https://github.com/SoliSpirit/v2ray-configs
-
-https://github.com/ripaojiedian/freenode
-
-https://github.com/Pawdroid/Free-servers
-
-https://github.com/Leon406/SubCrawler
-
-https://github.com/ermaozi/get_subscribe
-
-https://github.com/peasoft/NoMoreWalls
-
-https://github.com/HnCgs/HomayounConfigs
-
-https://github.com/igareck/vpn-configs-for-russia
-
-https://github.com/SoliSpirit/v2ray-configs
-
-
-## حمایت
-
-اگر کارهای بنده باعث دسترسی شما به اینترنت آزاد شده است ممنون میشم حمایتی هم از اینجانب انجام دهید
-
-`USDT (BEP20)`: 0x76a768B53Ca77B43086946315f0BDF21156bF424
-
-`USDT (TRC20)`: TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o
-
-`TON (TON)`: UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i
-
-@patterniha
+</div>

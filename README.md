@@ -12,19 +12,21 @@
 
 ## 🔗 لینک اشتراک
 
+👇 برای کپی، دکمه 📋 گوشه کادر را بزنید.
+
 <div dir="ltr">
 
-```
+```text
 https://raw.githubusercontent.com/xsparvin/Free-Configs/main/configs.txt#xsparvin
 ```
 
 </div>
 
-نسخه Base64 (اگر لینک بالا وارد نشد):
+نسخه Base64:
 
 <div dir="ltr">
 
-```
+```text
 https://raw.githubusercontent.com/xsparvin/Free-Configs/main/configs_base64.txt#xsparvin
 ```
 

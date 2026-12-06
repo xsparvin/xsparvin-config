@@ -1,4 +1,4 @@
-#profile-title: Free-Configs
+#profile-title: xsparvin
 #profile-update-interval: 1
 #profile-web-page-url: https://github.com/patterniha/Free-Configs
 # 219 configs from 73 healthy nodes x 3 variants, tested from 9918

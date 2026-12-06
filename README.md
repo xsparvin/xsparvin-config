@@ -3,13 +3,13 @@
 ## 🔗 Subscription Link | لینک اشتراک
 
 ```text
-https://raw.githubusercontent.com/xsparvin/xsparvin-xsfilterrnet/main/configs.txt#xsparvin
+https://raw.githubusercontent.com/xsparvin/xsparvin-config/main/configs.txt
 ```
 
 Base64:
 
 ```text
-https://raw.githubusercontent.com/xsparvin/xsparvin-xsfilterrnet/main/configs_base64.txt#xsparvin
+https://raw.githubusercontent.com/xsparvin/xsparvin-config/main/configs_base64.txt
 ```
 
 <div dir="rtl">

@@ -1,20 +1,18 @@
-# 🚀 Free-Configs | xsparvin
+# 🚀 xsparvin / xsfilterrnet
 
 ## 🔗 Subscription Link | لینک اشتراک
 
 ```text
-https://raw.githubusercontent.com/xsparvin/Free-Configs/main/configs.txt#xsparvin
+https://raw.githubusercontent.com/xsparvin/xsparvin-xsfilterrnet/main/configs.txt#xsparvin
 ```
 
 Base64:
 
 ```text
-https://raw.githubusercontent.com/xsparvin/Free-Configs/main/configs_base64.txt#xsparvin
+https://raw.githubusercontent.com/xsparvin/xsparvin-xsfilterrnet/main/configs_base64.txt#xsparvin
 ```
 
 <div dir="rtl">
-
-👆 برای کپی، دکمه گوشه کادر را بزنید.
 
 کانفیگ‌های رایگان که به‌صورت خودکار از منابع عمومی جمع‌آوری و تست می‌شوند.
 
@@ -48,7 +46,7 @@ https://raw.githubusercontent.com/xsparvin/Free-Configs/main/configs_base64.txt#
 
 1. برنامه V2Box یا Streisand یا Happ را نصب کنید.
 2. لینک اشتراک را کپی کنید.
-3. در برنامه لینک را به‌عنوان Subscription اضافه و به‌روزرسانی کنید.
+3. لینک را به‌عنوان Subscription اضافه و به‌روزرسانی کنید.
 4. تست بگیرید، وصل شوید و اجازه VPN بدهید.
 
 ---
